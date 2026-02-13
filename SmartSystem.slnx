@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Identity.API/Identity.API.csproj" />
+    <Project Path="User.API/UserAPI.csproj" Id="a3362d1b-3ad0-4744-b9dd-dbe76fcb1a2b" />
+  </Folder>
+</Solution>
